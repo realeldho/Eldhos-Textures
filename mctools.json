@@ -1,0 +1,42 @@
+{
+  "tool": "mctools-musicdisc",
+  "toolVersion": 1,
+  "items": [
+    {
+      "discId": "lava_chicken",
+      "discName": "Lava Chicken",
+      "displayName": "Montagem Hafiz x RealYoDzign",
+      "artist": "real_eldho",
+      "lore": [],
+      "duration": 179.6,
+      "volume": 1,
+      "audioPath": "assets/minecraft/sounds/records/lava_chicken.ogg",
+      "hasCustomTex": false
+    },
+    {
+      "discId": "pigstep",
+      "discName": "Pigstep",
+      "displayName": "Montagem Abhinav",
+      "artist": "real_eldho",
+      "lore": [],
+      "duration": 231.68,
+      "volume": 1,
+      "audioPath": "assets/minecraft/sounds/records/pigstep.ogg",
+      "hasCustomTex": false
+    },
+    {
+      "discId": "tears",
+      "discName": "Tears",
+      "displayName": "MAZHAYE",
+      "artist": "real_eldho",
+      "lore": [],
+      "duration": 208,
+      "volume": 1,
+      "audioPath": "assets/minecraft/sounds/records/tears.ogg",
+      "hasCustomTex": false
+    }
+  ],
+  "format": "java",
+  "pack_name": "Custom Music Disc",
+  "as_addon": false
+}

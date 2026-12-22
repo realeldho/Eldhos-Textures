@@ -1,11 +1,310 @@
 {
-	"providers": [
-        {
-            "type": "bitmap",
-            "file": "minecraft:custom/haikis_icon.png",
-            "ascent": 8,
-            "height": 8,
-            "chars": ["\uDBA3\uDF26"]
-        }
-	]
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "minecraft:custom/haikis_icon.png",
+      "ascent": 8,
+      "height": 8,
+      "chars": [
+        "󸼦"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/empty.png",
+      "ascent": -32768,
+      "height": -130,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/empty.png",
+      "ascent": -32768,
+      "height": -66,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/empty.png",
+      "ascent": -32768,
+      "height": -34,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/empty.png",
+      "ascent": -32768,
+      "height": -18,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/empty.png",
+      "ascent": -32768,
+      "height": -10,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/empty.png",
+      "ascent": -32768,
+      "height": -6,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/empty.png",
+      "ascent": -32768,
+      "height": -4,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/empty.png",
+      "ascent": -32768,
+      "height": -3,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/empty.png",
+      "ascent": -32768,
+      "height": 0,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/empty.png",
+      "ascent": -32768,
+      "height": 1,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/empty.png",
+      "ascent": -32768,
+      "height": 3,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/empty.png",
+      "ascent": -32768,
+      "height": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/empty.png",
+      "ascent": -32768,
+      "height": 15,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/empty.png",
+      "ascent": -32768,
+      "height": 31,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/empty.png",
+      "ascent": -32768,
+      "height": 63,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/empty.png",
+      "ascent": -32768,
+      "height": 127,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:gui/container/brewing_stand_guide_left.png",
+      "ascent": 13,
+      "height": 207,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:gui/container/brewing_stand_guide_right.png",
+      "ascent": 13,
+      "height": 161,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:gui/container/furnace_guide.png",
+      "ascent": 13,
+      "height": 103,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:gui/container/smoker_guide.png",
+      "ascent": 13,
+      "height": 103,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:gui/container/blast_furnace_guide.png",
+      "ascent": 13,
+      "height": 103,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:gui/container/hopper_guide.png",
+      "ascent": 13,
+      "height": 103,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:gui/container/dropper_guide.png",
+      "ascent": 13,
+      "height": 103,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:gui/container/dispenser_guide.png",
+      "ascent": 13,
+      "height": 103,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:gui/container/chest_guide.png",
+      "ascent": 13,
+      "height": 103,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:gui/container/barrel_guide.png",
+      "ascent": 13,
+      "height": 103,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:gui/container/shulker_box_guide.png",
+      "ascent": 13,
+      "height": 103,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:gui/container/large_chest_guide.png",
+      "ascent": 13,
+      "height": 103,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:gui/container/jukebox_guide.png",
+      "ascent": -52,
+      "height": 74,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:gui/container/sculk_sensor_guide.png",
+      "ascent": -52,
+      "height": 80,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:gui/container/decorated_pot_guide.png",
+      "ascent": -52,
+      "height": 66,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/comparator.png",
+      "ascent": 7,
+      "height": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/clock.png",
+      "ascent": 7,
+      "height": 7,
+      "chars": [
+        ""
+      ]
+    }
+  ]
 }

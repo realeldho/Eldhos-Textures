@@ -1,19 +1,11 @@
 {
-  "enchantment.level.1": "1",
-  "enchantment.level.2": "2",
-  "enchantment.level.3": "3",
-  "enchantment.level.4": "4",
-  "enchantment.level.5": "5",
-  "enchantment.level.6": "6",
-  "enchantment.level.7": "7",
-  "enchantment.level.8": "8",
-  "enchantment.level.9": "9",
-  "enchantment.level.10": "10",
-  "potion.potency.1": "2",
-  "potion.potency.2": "3",
-  "potion.potency.3": "4",
-  "potion.potency.4": "5",
-  "potion.potency.5": "6",
-  "container.brewing": "§f§r              Brewing Stand              §f",
-  "menu.game": "清酒"
+  "item.minecraft.music_disc_lava_chicken": "Montagem Hafiz x RealYoDzign",
+  "item.minecraft.music_disc_lava_chicken.desc": "real_eldho - Montagem Hafiz x RealYoDzign",
+  "jukebox_song.minecraft.lava_chicken": "real_eldho - Montagem Hafiz x RealYoDzign",
+  "item.minecraft.music_disc_pigstep": "Montagem Abhinav",
+  "item.minecraft.music_disc_pigstep.desc": "real_eldho - Montagem Abhinav",
+  "jukebox_song.minecraft.pigstep": "real_eldho - Montagem Abhinav",
+  "item.minecraft.music_disc_tears": "MAZHAYE",
+  "item.minecraft.music_disc_tears.desc": "real_eldho - MAZHAYE",
+  "jukebox_song.minecraft.tears": "real_eldho - MAZHAYE"
 }
