@@ -1,7 +1,7 @@
 {
-  "parent": "minecraft:block/template_two_candles",
+  "parent": "minecraft:block/eldho/lit_two",
   "textures": {
-    "all": "minecraft:block/orange_candle_lit",
+    "all": "minecraft:block/orange_candle",
     "particle": "block/blank"
   }
 }

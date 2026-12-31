@@ -3,7 +3,7 @@ uint toint(vec4 col) {
    return uint((icol.r << 24) + (icol.g << 16) + (icol.b << 8) + icol.a);
 }
 vec4 tovec(uint col) {
-    return vec4(col >> 24 % 256, (col >> 16) % 256u, (col >> 8) % 256u, col % 256u) / 255.;
+    return vec4((col >> 24) % 256u, (col >> 16) % 256u, (col >> 8) % 256u, col % 256u) / 255.;
 }
 
 bool _isBlockOutline(float lineWidth, vec4 colourAttribute) {

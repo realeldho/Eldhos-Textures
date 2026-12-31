@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/wooden_sword",
+  "textures": {
+    "sword": "minecraft:item/wooden_sword_damaged0",
+    "particle": "#sword"
+  }
+}

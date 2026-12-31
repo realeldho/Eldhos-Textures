@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/netherite_sword",
+  "textures": {
+    "sword": "minecraft:item/netherite_sword_damaged0",
+    "particle": "#sword"
+  }
+}
