@@ -1,0 +1,25 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/end_crystal"
+  },
+  "display": {
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        22
+      ],
+      "translation": [
+        -0.35,
+        3.75,
+        1.13
+      ],
+      "scale": [
+        0.445,
+        0.445,
+        0.445
+      ]
+    }
+  }
+}

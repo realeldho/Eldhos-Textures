@@ -1,52 +1,34 @@
-SUNNY EDITION  /  JAVA 1.21.11
+Eldho++  |  Minecraft Java 1.21.11
 Author: RealEldho
 
 INSTALL
-Put the main ZIP in your launcher's resourcepacks folder. Keep it zipped.
-Disable the previous copy and put this pack above other packs that change
-fire, GUI, fonts or translations. Apply with Done. F3 + T reloads textures.
+Copy this ZIP into the resourcepacks folder for your game instance.
+Enable just this version of Eldho++ and move it above other packs.
+Disable previous versions and any separate panorama or music packs.
+Press F3 + B to toggle entity hitboxes.
 
-The fog override and fullbright lightmap are included in this ZIP.
-Use Minecraft Java 1.21.11's built-in renderer for clear terrain.
-Sodium renders terrain with its own shaders, so terrain fog and the
-Darkness distance limit can remain with Sodium enabled. Other shader
-packs may also replace the built-in rendering. This resource pack
-changes visuals only. The Darkness status and timer remain active.
+CHANGES
+• Integrated 43 shield pattern textures from Better Banners on Shields v2
+  by NinjaKai_. Your existing shield hand and blocking poses are preserved.
+• Reduced visible snowfall to 40 flake samples per weather tile, down from
+  129. Rain, snow blocks, powder snow and weather mechanics are unchanged.
+• The line shader hides the red eye boxes and blue look arrows. The outer
+  boxes remain white. The shader can also hide debug lines with exactly
+  the same color and width. It cannot determine actual attack reach.
+• Restored Minecraft's menu panorama and removed custom audio, names and
+  metadata for the Pigstep, Tears and Lava Chicken discs. Other sound
+  effects and the redstone guides remain.
+• Rebuilt the End Crystal item with a glass rim, black center and a smaller
+  first-person pose. Only this item has its purple shine suppressed in
+  first person and the GUI. The placed crystal texture is unchanged.
+• Removed hidden faces and combined flat faces on six crossbow models, two
+  fishing rod models, shears and flint and steel. Together these models
+  now have 1,428 faces instead of 6,138.
 
-WHAT CHANGED
-• Red trapped chests, including both halves of a double chest.
-• Black End crystal with silver highlights inspired by the respawn anchor.
-• Reconnected the two brewing charts to the matching font glyphs.
-  US English includes the container guides, timing labels, numeric levels
-  and your custom disc names. Repaired translations for the other bundled
-  locales. Used native spacing in place of invalid bitmap spacer heights.
-• Recoloured normal fire and retained the original timing and transparency.
-  The low first-person overlay and thin floor flame stay in place.
-  Campfires, regular torches, lanterns, lit candle wicks, furnace flames,
-  fire charges, blaze powder, fire-resistance icon and small flame particles
-  use the violet palette. Soul fire, copper fire, lava and redstone are
-  separate effects. Block lighting itself does not turn purple.
-• Added a fixed, centered 3840 × 2160 One Piece menu background.
-  Best viewed in 16:9 at GUI Scale 4 for 1080p or 8 for 4K.
-• Restored game-supplied trial spawner models. Fixed the missing particle
-  slot across all 16 signal levels. Updated the shield display models,
-  cleaned up invalid item references, and consolidated duplicate anchor
-  animations while retaining the five charge indicators.
-• Connected the existing damaged sword art for the seven materials at
-  50%, 75% and 90% durability used. Kept the original 3D tools, compact
-  items, mace enchantment variants, transparent interface and sound files.
-• Updated loom, horse, bundle and status-effect slots to the current GUI
-  paths. The original armor trim textures remain at their active paths.
-• Kept the fullbright, light inventory labels, white block outline and
-  hidden beacon-beam effects in the main ZIP. Restored the fog
-  override, removed inactive old-version overlays, and restored the game's
-  splash messages instead of the tool-generated advertising list.
-• Kept optional Respackopts, OptiFine and Eating Animation resources.
-  Their optional features need the matching mods. No mods are bundled.
-
-NOTES
-The guide is drawn by the translated container title. A server that
-renames this menu can replace the guide. If a panel is cut off, reduce
-GUI Scale by one step. At 1920 × 1080, try GUI Scale 4.
-Some other mods draw over the side panels. Check with this pack on its
-own first. To compare the background, set Menu Background Blur to 0.
+COMPATIBILITY
+The pack includes the earlier fog and fullbright shaders. Sodium may warn
+about the fog include and can still apply terrain fog or the Darkness
+distance limit. Other shader packs can override hitbox and item rendering.
+The pack does not change status timers, attacks or server hit detection.
+Optional Respackopts, OptiFine and Eating Animation resources remain.
+No mods are bundled.

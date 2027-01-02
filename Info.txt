@@ -1,4 +1,4 @@
-RealEldho's Textures | Sunny Edition
+Eldho++  |  Java 1.21.11
 Author: RealEldho
-Minecraft Java 1.21.11
 Resource pack format 75.0
+Better Banners on Shields v2 by NinjaKai_

@@ -26,6 +26,17 @@ const mat4 VIEW_SCALE = mat4(
 );
 
 void main() {
+    // 1.21.11 entity debug gizmos use a 2.5 px stroke for the eye box and view arrow.
+    // Test the source color before the pack changes the selected block outline.
+    if (LineWidth == 2.5 && (all(equal(Color, vec4(1.0, 0.0, 0.0, 1.0))) ||
+                             all(equal(Color, vec4(0.0, 0.0, 1.0, 1.0))))) {
+        gl_Position = vec4(2.0, 2.0, 2.0, 1.0);
+        vertexColor = vec4(0.0);
+        sphericalVertexDistance = 0.0;
+        cylindricalVertexDistance = 0.0;
+        return;
+    }
+
     vec4 linePosStart = ProjMat * VIEW_SCALE * ModelViewMat * vec4(Position, 1.0);
     vec4 linePosEnd = ProjMat * VIEW_SCALE * ModelViewMat * vec4(Position + Normal, 1.0);
 
