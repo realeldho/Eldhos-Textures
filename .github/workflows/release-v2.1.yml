@@ -1,0 +1,35 @@
+name: Publish Eldho's Textures v2.1
+on:
+  push:
+    branches: ['release/v2.1']
+permissions:
+  contents: write
+concurrency: eldho-textures-v2-1
+jobs:
+  release:
+    if: github.repository == 'realeldho/Eldhos-Textures'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify the tested ZIP and publish v2.1
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          gh api "repos/$GH_REPO/git/blobs/e42eb74c7d37cc7d6418df5bdd6c13e2238ce5e7" --jq .content | base64 --decode > 'Eldho++1.21.11.zip'
+          echo 'fcf40c893bd59f951afce96bf73879d577ee737189cc81e8aeba8182f60ac710  Eldho++1.21.11.zip' | sha256sum --check -
+          unzip -tq 'Eldho++1.21.11.zip'
+          cat > updates.md <<'NOTES'
+          Updates
+          
+          - Better Banners on Shields by NinjaKai_
+          - Reduced visible snowfall by 69%
+          - Cleaner F3 + B hitboxes without red eye lines or blue direction arrows
+          - Black End Crystal in both hands and the inventory, with the placed crystal unchanged
+          - Restored the default Minecraft panorama and original jukebox music
+          - Optimised 3D tool models and reduced pack size by 84%
+          
+          Tested on Minecraft Java 1.21.11 with and without Sodium 0.8.15.
+          NOTES
+          gh release create v2.1 'Eldho++1.21.11.zip' --target 2c5e72372e9fc60aabc27f7a5bb1dff8c400c11e --title "Eldho's Textures v2.1" --notes-file updates.md --latest
